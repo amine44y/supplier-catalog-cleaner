@@ -1,0 +1,9 @@
+sku,ean,product_name,brand,category,unit,pack_quantity,price,currency,stock,image_url,supplier,source_rows,confidence,needs_review
+CL-090,,Microfiber cloths pack,Generic,Cleaning,pack,1,450,DZD,500,https://example.com/images/cl-090.jpg,Atlas Distribution,supplier_a_messy.csv:7,100,no
+KN-778,,Knife holder magnetic,,Kitchen,piece,1,,DZD,35,not-a-url,Atlas Distribution,supplier_a_messy.csv:5,60,yes
+SP-620,,Spice rack 12 jars,,Kitchen,pack,1,,DZD,16,https://example.com/images/sp-620.jpg,Sahara Wholesale,supplier_b_messy.csv:5,68,yes
+OR-515,6194002805155,Kitchen organizer rack,Generic,Kitchen,piece,1,2350.75,DZD,42,https://example.com/images/or-515.jpg,Sahara Wholesale,supplier_b_messy.csv:4,100,no
+TF-001,3168430320012,Ingenio frying pan 28cm,Tefal,Kitchen,piece,1,4850,DZD,30,https://example.com/images/tf-001.jpg,Atlas Distribution; Sahara Wholesale,supplier_a_messy.csv:2; supplier_a_messy.csv:3; supplier_b_messy.csv:2,100,no
+MO-310,3016661153104,Blender 1.5l,Moulinex,Small Appliances,piece,1,12900,DZD,1,https://example.com/images/mo-310.jpg,Atlas Distribution,supplier_a_messy.csv:6,100,no
+PH-880,8710103988801,Air fryer 5L,Philips,Small Appliances,piece,1,18500,DZD,7,https://example.com/images/ph-880.jpg,Sahara Wholesale,supplier_b_messy.csv:6,100,no
+BX-204,,Storage box 12l,Generic,Storage,piece,1,950.5,DZD,140,https://example.com/images/bx-204.jpg,Atlas Distribution; Sahara Wholesale,supplier_a_messy.csv:4; supplier_b_messy.csv:3,100,no

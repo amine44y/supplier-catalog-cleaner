@@ -1,0 +1,7 @@
+source_file,source_row,sku,field,issue,value
+examples/supplier_a_messy.csv,5,KN-778,brand,missing_or_invalid,
+examples/supplier_a_messy.csv,5,KN-778,price,missing_or_invalid,à confirmer
+examples/supplier_a_messy.csv,5,KN-778,image_url,invalid_url,not-a-url
+examples/supplier_a_messy.csv,5,KN-778,price,unparseable_price,à confirmer
+examples/supplier_b_messy.csv,5,SP-620,brand,missing_or_invalid,
+examples/supplier_b_messy.csv,5,SP-620,price,missing_or_invalid,
